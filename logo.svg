@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 130" role="img" aria-label="Minneapolis Concrete Contractors">
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(8, 5)">
+      <rect x="38" y="28" width="44" height="74" fill="#888"/><rect x="34" y="24" width="52" height="8" fill="#84cc16"/><rect x="42" y="44" width="36" height="6" fill="#666"/><rect x="42" y="62" width="36" height="6" fill="#666"/><rect x="42" y="80" width="36" height="6" fill="#666"/>
+    </g>
+    <line x1="138" y1="18" x2="138" y2="112" stroke="#84cc16" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+    <g font-family="Arial Black, Helvetica Neue, Arial, sans-serif" text-anchor="start">
+      <text x="150" y="70" font-size="28" font-weight="800" fill="#1f1f1f" letter-spacing="0.8">MINNEAPOLIS</text>
+      <text x="150" y="106" font-size="15" font-weight="700" fill="#84cc16" letter-spacing="2.8">CONCRETE CONTRACTORS</text>
+    </g>
+  </g>
+</svg>
